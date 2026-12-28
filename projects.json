@@ -1,0 +1,95 @@
+{
+ "projects": [
+  {
+   "name": "Checkrift",
+   "repository": "https://github.com/AeroCrafter/Checkrift",
+   "license": "MIT",
+   "task": "Compare GitHub Actions runs and distinguish missing steps from skipped steps.",
+   "task_zh": "对比两次 GitHub Actions 运行，查找新增失败和缺少的步骤。",
+   "requirements": "Browser or Node.js 20+",
+   "start_url": "https://aerocrafter.github.io/Checkrift/#packaging",
+   "limitations": "Step outcomes cannot establish test coverage or a shared root cause.",
+   "cli_guide": "https://aerocrafter.github.io/Checkrift/llms.txt"
+  },
+  {
+   "name": "BrightSync",
+   "repository": "https://github.com/AeroCrafter/BrightSync",
+   "license": "MIT",
+   "task": "Dim one external display independently of the MacBook display.",
+   "task_zh": "单独调节 Mac 外接显示器亮度。",
+   "requirements": "macOS 13+ on Apple silicon or Intel",
+   "start_url": "https://github.com/AeroCrafter/BrightSync/releases/latest",
+   "limitations": "Hardware brightness support depends on the display and connection."
+  },
+  {
+   "name": "ssd-write-guard",
+   "repository": "https://github.com/AeroCrafter/ssd-write-guard",
+   "license": "MIT",
+   "task": "Measure AI log growth and monitor SSD wear.",
+   "task_zh": "查看 Mac 硬盘健康与 AI 工具日志增长。",
+   "requirements": "macOS and Node.js 20+ for local measurements",
+   "start_url": "https://aerocrafter.github.io/ssd-write-guard/",
+   "limitations": "Real measurements require a local service. SMART data requires smartmontools."
+  },
+  {
+   "name": "TouchLink",
+   "repository": "https://github.com/AeroCrafter/TouchLink",
+   "license": "MIT",
+   "task": "Control a Mac from an iPhone trackpad or iPad keyboard.",
+   "task_zh": "把 iPhone 当触控板或把 iPad 当 Mac 键盘。",
+   "requirements": "macOS 13+, iOS or iPadOS 16+",
+   "start_url": "https://github.com/AeroCrafter/TouchLink#build",
+   "limitations": "Requires a Mac companion service and a mobile app."
+  },
+  {
+   "name": "iPad-Focus-Clock",
+   "repository": "https://github.com/AeroCrafter/iPad-Focus-Clock",
+   "license": "MIT",
+   "task": "Track study sessions and view a heatmap.",
+   "task_zh": "用横屏计时器记录学习时长。",
+   "requirements": "iPadOS 26",
+   "start_url": "https://github.com/AeroCrafter/iPad-Focus-Clock#build",
+   "limitations": "Build the app in Xcode."
+  },
+  {
+   "name": "Logi-Mouse",
+   "repository": "https://github.com/AeroCrafter/Logi-Mouse",
+   "license": "MIT",
+   "task": "Inspect a Logitech G304 X mouse and receiver over USB.",
+   "task_zh": "读取罗技 G304 X 鼠标和接收器信息。",
+   "requirements": "G304 X LIGHTSPEED",
+   "start_url": "https://github.com/AeroCrafter/Logi-Mouse#what-the-device-reported",
+   "limitations": "The Bluetooth prototype runs on a separate nRF52833 development kit."
+  },
+  {
+   "name": "Goggles3-Toolkit",
+   "repository": "https://github.com/AeroCrafter/Goggles3-Toolkit",
+   "license": "MIT",
+   "task": "Watch a DJI Goggles 3 feed and record MP4 on a Mac.",
+   "task_zh": "在 Mac 上看飞行眼镜画面并录制视频。",
+   "requirements": "Apple silicon Mac with macOS 14+",
+   "start_url": "https://github.com/AeroCrafter/Goggles3-Toolkit#build-the-toolkit",
+   "limitations": "Goggles N3 and screen sharing are experimental."
+  },
+  {
+   "name": "PIDLab",
+   "repository": "https://github.com/AeroCrafter/PIDLab",
+   "license": "MIT",
+   "task": "Compare stick inputs with gyro traces in Betaflight Blackbox logs.",
+   "task_zh": "用黑匣子日志对比打杆输入和陀螺仪响应。",
+   "requirements": "macOS 26+",
+   "start_url": "https://github.com/AeroCrafter/PIDLab#requirements",
+   "limitations": "Step response needs deliberate stick movements in the log."
+  },
+  {
+   "name": "analog-rx",
+   "repository": "https://github.com/AeroCrafter/analog-rx",
+   "license": null,
+   "task": "Check 5.8 GHz analog FPV compatibility for DJI Goggles 3.",
+   "task_zh": "核对飞行眼镜与模拟图传的兼容版本。",
+   "requirements": "DJI Goggles 3 firmware 01.00.1600 build 38460",
+   "start_url": "https://github.com/AeroCrafter/analog-rx#requirements",
+   "limitations": "Public distribution page. No open-source license specified for the installer or plugin."
+  }
+ ]
+}
