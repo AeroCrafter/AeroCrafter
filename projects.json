@@ -1,6 +1,36 @@
 {
  "projects": [
   {
+   "name": "AxisCAD",
+   "repository": "https://github.com/AeroCrafter/AxisCAD",
+   "license": "PolyForm-Noncommercial-1.0.0",
+   "task": "Design parts and assemblies, create drawings and view SOLIDWORKS files on a Mac.",
+   "task_zh": "在 Mac 上设计零件、装配组件、生成工程图，并查看 SOLIDWORKS 文件。",
+   "requirements": "Apple silicon, macOS 14+, Xcode with the macOS 26 SDK, Python 3 and Open CASCADE 7.8.1",
+   "start_url": "https://github.com/AeroCrafter/AxisCAD#build-and-run--构建运行",
+   "limitations": "Noncommercial use. The interface is in Simplified Chinese. Native SOLIDWORKS editing is experimental."
+  },
+  {
+   "name": "Goggles3-Toolkit",
+   "repository": "https://github.com/AeroCrafter/Goggles3-Toolkit",
+   "license": "MIT",
+   "task": "Watch a DJI Goggles 3 feed and record MP4 on a Mac.",
+   "task_zh": "在 Mac 上看飞行眼镜画面并录制视频。",
+   "requirements": "Apple silicon Mac with macOS 14+",
+   "start_url": "https://github.com/AeroCrafter/Goggles3-Toolkit#build-the-toolkit",
+   "limitations": "Goggles N3 and screen sharing are experimental."
+  },
+  {
+   "name": "PIDLab",
+   "repository": "https://github.com/AeroCrafter/PIDLab",
+   "license": "MIT",
+   "task": "Compare stick inputs with gyro traces in Betaflight Blackbox logs.",
+   "task_zh": "用黑匣子日志对比打杆输入和陀螺仪响应。",
+   "requirements": "macOS 26+",
+   "start_url": "https://github.com/AeroCrafter/PIDLab#requirements",
+   "limitations": "Step response needs deliberate stick movements in the log."
+  },
+  {
    "name": "Checkrift",
    "repository": "https://github.com/AeroCrafter/Checkrift",
    "license": "MIT",
@@ -60,26 +90,6 @@
    "requirements": "G304 X LIGHTSPEED",
    "start_url": "https://github.com/AeroCrafter/Logi-Mouse#what-the-device-reported",
    "limitations": "The Bluetooth prototype runs on a separate nRF52833 development kit."
-  },
-  {
-   "name": "Goggles3-Toolkit",
-   "repository": "https://github.com/AeroCrafter/Goggles3-Toolkit",
-   "license": "MIT",
-   "task": "Watch a DJI Goggles 3 feed and record MP4 on a Mac.",
-   "task_zh": "在 Mac 上看飞行眼镜画面并录制视频。",
-   "requirements": "Apple silicon Mac with macOS 14+",
-   "start_url": "https://github.com/AeroCrafter/Goggles3-Toolkit#build-the-toolkit",
-   "limitations": "Goggles N3 and screen sharing are experimental."
-  },
-  {
-   "name": "PIDLab",
-   "repository": "https://github.com/AeroCrafter/PIDLab",
-   "license": "MIT",
-   "task": "Compare stick inputs with gyro traces in Betaflight Blackbox logs.",
-   "task_zh": "用黑匣子日志对比打杆输入和陀螺仪响应。",
-   "requirements": "macOS 26+",
-   "start_url": "https://github.com/AeroCrafter/PIDLab#requirements",
-   "limitations": "Step response needs deliberate stick movements in the log."
   },
   {
    "name": "analog-rx",
