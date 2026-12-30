@@ -1,6 +1,6 @@
 ### Hi, I’m Derek 👋
 
-I’m building **[AxisCAD](https://github.com/AeroCrafter/AxisCAD)**, a Mac app for designing parts and opening [SOLIDWORKS files](https://github.com/AeroCrafter/AxisCAD/blob/main/Docs/Native-SOLIDWORKS.md).
+I’m building **[AxisCAD](https://github.com/AeroCrafter/AxisCAD)**, Mac Solidworks for designing parts and opening [SOLIDWORKS files](https://github.com/AeroCrafter/AxisCAD/blob/main/Docs/Native-SOLIDWORKS.md).
 
 ![Swift](assets/stack/swift.svg) ![C++](assets/stack/cplusplus.svg) ![Python](assets/stack/python.svg) ![JavaScript](assets/stack/javascript.svg)
 
